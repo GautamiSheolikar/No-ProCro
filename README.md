@@ -40,6 +40,6 @@ The game features:
 
 ## 📂 Project Structure
 
-*   `Gautami_Game.html`: The main HTML structured file containing UI overlays.
+*   `index.html`: The main HTML structured file containing UI overlays.
 *   `style.css`: The stylesheet defining the game's vibrant aesthetics.
 *   `script.js`: The core game engine with logic, levels, and rendering.
